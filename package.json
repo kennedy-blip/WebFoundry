@@ -1,0 +1,25 @@
+{
+  "name": "webdev",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-html": "^6.4.12",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "acorn": "^8.19.1",
+    "codemirror": "^6.0.2",
+    "css-tree": "^3.2.1",
+    "htmlhint": "^1.9.2"
+  }
+}
